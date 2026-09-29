@@ -1,0 +1,11 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{math}
+
+\PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{pythagoras}\PYG{p}{(}\PYG{n}{a}\PYG{p}{,} \PYG{n}{b}\PYG{p}{):}
+    \PYG{k}{return} \PYG{n}{math}\PYG{o}{.}\PYG{n}{sqrt}\PYG{p}{(}\PYG{n}{a}\PYG{o}{**}\PYG{l+m+mi}{2} \PYG{o}{+} \PYG{n}{b}\PYG{o}{**}\PYG{l+m+mi}{2}\PYG{p}{)}
+
+\PYG{n}{side1} \PYG{o}{=} \PYG{l+m+mi}{3}
+\PYG{n}{side2} \PYG{o}{=} \PYG{l+m+mi}{4}
+\PYG{n}{hypotenuse} \PYG{o}{=} \PYG{n}{pythagoras}\PYG{p}{(}\PYG{n}{side1}\PYG{p}{,} \PYG{n}{side2}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}Hypotenuse:\PYGZdq{}}\PYG{p}{,} \PYG{n}{hypotenuse}\PYG{p}{)}
+\end{MintedVerbatim}

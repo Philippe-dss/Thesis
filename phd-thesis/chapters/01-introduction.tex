@@ -1,75 +1,37 @@
 \section{Background}
+\subsection{Cosmology}
+% This template is not intended to be a full tutorial on \LaTeX. 
+% However, throughout the thesis we have included examples of the most commonly used elements—such as equations, nomenclature, images, acronyms, and tables—to help you incorporate them effectively into your own work.
+% % Tip: Use a blank line in LaTeX to start a new paragraph.
 
-This template is not intended to be a full tutorial on \LaTeX. 
-However, throughout the thesis we have included examples of the most commonly used elements—such as equations, nomenclature, images, acronyms, and tables—to help you incorporate them effectively into your own work.
-% Tip: Use a blank line in LaTeX to start a new paragraph.
+% To develop a scientific thesis, you will almost certainly need to manage both \textbf{acronyms} and \textbf{scientific symbols}.  
+% The \texttt{acronym} package allows you to define acronyms once and use them uniformly throughout the document.  
+% For instance, the acronym \ac{TLA} is printed in full the first time it appears, then abbreviated afterwards.
+% % Good practice: Keep the acronym definitions in a separate file for clarity.
 
-To develop a scientific thesis, you will almost certainly need to manage both \textbf{acronyms} and \textbf{scientific symbols}.  
-The \texttt{acronym} package allows you to define acronyms once and use them uniformly throughout the document.  
-For instance, the acronym \ac{TLA} is printed in full the first time it appears, then abbreviated afterwards.
-% Good practice: Keep the acronym definitions in a separate file for clarity.
+% Scientific nomenclature, on the other hand, is handled differently.  
+% Symbols and technical quantities can be defined using the \verb|\nomenclature| command, allowing them to be automatically compiled into a neatly formatted list.
 
-Scientific nomenclature, on the other hand, is handled differently.  
-Symbols and technical quantities can be defined using the \verb|\nomenclature| command, allowing them to be automatically compiled into a neatly formatted list.
+% For example:
+% - the speed of light: $c$ \nomenclature{$c$}{Speed of light in a vacuum}  
+% - force: $F = ma$ \nomenclature{$F$}{Force applied on an object}  
+% - energy: $E$ \nomenclature{$E$}{Energy of a system}  
+% - operators such as $\nabla$ \nomenclature{$\nabla$}{Vector differential operator (del)}  
+%   and $\partial$ \nomenclature{$\partial$}{Partial derivative operator}
 
-For example:
-- the speed of light: $c$ \nomenclature{$c$}{Speed of light in a vacuum}  
-- force: $F = ma$ \nomenclature{$F$}{Force applied on an object}  
-- energy: $E$ \nomenclature{$E$}{Energy of a system}  
-- operators such as $\nabla$ \nomenclature{$\nabla$}{Vector differential operator (del)}  
-  and $\partial$ \nomenclature{$\partial$}{Partial derivative operator}
-
-All these definitions are collected and printed in the *Nomenclature* section using the \verb|\printnomenclature| command found in the main file.
+% All these definitions are collected and printed in the *Nomenclature* section using the \verb|\printnomenclature| command found in the main file.
 % Tip: Remember to run "MakeIndex" (Overleaf does this automatically with the correct settings).
+At school, in French literature class, we were told to start essays with a sweeping introduction:
+``Experience X has always been a fascination of Y people, and this texts delves into how...''
+When taking English literature, we were told to do the opposite.
+One should start with a thesis statment;
+Point by point, paragraph by paragraph, the author brings the reader to the conclusion set by
+the thesis statement at the very beginning.
 
-For more information, you can consult the official \LaTeX\ documentation or support material from postgraduate research centres such as the Early Career Researcher Institute \cite{ImperialECR}.
+The development of photometric observatories such as the NSF-DOE Vera C. Rubin Observatory and the Nancy Grace Roman Space Telescope,
+are forcing the field of \ac{SN Ia} for cosmology to develop new methods to continue
+being competitive at inferring cosmological parameters.
 
-% -------------------------------------------------------------
-% Figures
-% -------------------------------------------------------------
-You will also likely need to include figures and illustrations throughout your thesis.  
-Figures may show experimental results, conceptual diagrams, or processed data visualisations.  
-The example below demonstrates how to insert a typical image using the \texttt{figure} environment.
-
-% The 'h!' option suggests LaTeX place the figure roughly "here".
-% The optional short caption appears in the List of Figures.
-% Modify the image width using width=0.8\textwidth (or any percentage).
-\begin{figure}[h!]
-    \centering
-    \includegraphics[width=0.8\textwidth]{figures/11-Fig2.png}
-    \caption[This is an example image]{Supply chain diagram of green hydrogen production. Adapted from \cite{Godinho2024}.}
-    \label{fig:example1}
-\end{figure}
-
-% -------------------------------------------------------------
-% Research Questions
-% -------------------------------------------------------------
-\section{Research Questions}
-
-The thesis is guided by a set of core research questions that structure the investigation and provide a clear analytical direction.  
-These questions help define the scope of the study and ensure that each chapter contributes meaningfully to the overarching aims of the work.
-It is entirely up to the author how to organise the chapters; however, a clear list of research questions is considered good academic practice and greatly benefits the reader.
-
-A common way to present the key research questions is through a list, such as:
-
-\begin{itemize}
-    \item How do existing frameworks or theoretical models influence the interpretation of the studied phenomena? 
-    \item What are the main methodological challenges associated with analysing the selected datasets or experimental conditions?
-    \item Which approaches or technologies offer the most effective pathway for addressing the problem outlined in the introduction?
-\end{itemize}
-
-% -------------------------------------------------------------
-% Contributions
-% -------------------------------------------------------------
-\subsection{Contributions}
-
-This thesis provides several contributions to the existing body of knowledge.  
-
-First, it advances theoretical understanding by examining how established frameworks shape the interpretation of complex systems or phenomena.  
-
-Second, it addresses methodological limitations in current literature by proposing more robust analytical strategies tailored to the datasets and experimental conditions investigated.  
-
-Third, it evaluates and compares state-of-the-art approaches and technologies, identifying the most effective pathways for addressing the central research problem.
-
-Taken together, these contributions extend contemporary scholarship and guide future work in the area, much in the same way that influential earlier works have shaped their fields.  
-For example, the impact of \cite{Orwell1984tex} on British dystopian literature is difficult to overstate; discussing dystopia without referencing Orwell is rather like attempting a PhD without caffeine: possible in principle, but seldom observed in practice.
+Inferring the expansion rate of the local Universe won the Nobel prize in 2011 for work published in the late 1990s
+(\cite{perlmutterMeasurementsCosmologicalParameters1997, riessObservationalEvidenceSupernovae1998}).
+The work was conducted with some \ac{SN Ia} from the Harvard-Smithsonian Center for Astrophysics (CfA).
