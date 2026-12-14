@@ -1,0 +1,70 @@
+% The aim of this chapter is to introduce cosmology from its original form to provide the context of SN~Ia cosmology.
+\section{A Brief History of Time}
+Cosmology is the study of the evolution of the Universe, and of its contents, as a whole.
+This monumental task evolved throughout the years.
+Aristotle thought\dots
+In Middle Ages Europe, the Church, deeply linked with the policies of States,
+commanding significant wealth and knowledge, ordered and controlled scientific inquiry. 
+Such ideas of $0$ the number was initially anathema to the Church:
+Infinity and nothing were, in short, things only God could be,
+so using $0$ as a tool was prohibited.
+Such thoughts weren't a problem for, for example, Hindus on the Indian peninsula,
+who introduced the idea of the $0$ and infinity to Arabic people in the \dots,
+who introduced the idea to Christians in the \dots,
+before becomming more accepted in \dots
+
+Something about astronomers\dots
+
+Fast-forwarding to the early $20^{\rm th}$ century, more truths about the Universe appeared (rephrase):
+A model for the atom was created;
+Evidence of other `universes' i.e., galaxies, was presented;
+A mathematical description of the large scales of the Universe was done. 
+Let's focus on the last one.
+\ac{GR}, as it came to be known, aims to describe how mass, energy, and spacetime are all linked.
+Though findings clash with future developments in quantum i.e., smallest-scale, physics,
+the largest scales seem to obey \ac{GR}'s rules.
+
+It is worth spending time looking into the foundations of \ac{GR}.
+In reality a geometry course packaged into a Physics curriculum, the main topic of \ac{GR} is
+the metric of a given spacetime, usually in four dimensions, $g_{\mu\nu}$.
+Spacetime is defined as having four dimensions $(x_0,x_1,x_2,x_3)$, where usually the time dimension $t=x_0$.
+The spacetime element of a given infinitesimal path is
+\begin{equation}
+    \left(\mathrm{d}s\right)^2=g_{\mu\nu}\mathrm{d}x^{\mu}\mathrm{d}x^{\nu},
+    \label{eq:spacetime-element}
+\end{equation}
+where we have adopted the Einstein notation
+$g_{\mu}\mathrm{d}x^{\mu}=\sum_{\mu}g_{\mu}\mathrm{d}x_{\mu}$.
+This spacetime element is the crux of trying to describe motion in the Universe.
+Let's derive an example distance in the Universe.
+Light, by principle, will follow null geodesics i.e., $\mathrm{d}s^2=0$.
+We can then assume that the Universe's expansion is homogeneous and isotropic.
+So, considering a distance between two points in space $x_1(t_0)$ and $x_2(t_0)$ at time $t_0$, $r(t_0)$,
+if the Universe grows by a factor $a$ between times $t_0$ and $t_1$,
+this growth factor will be the same in any direction, at any location, of the Universe.
+Everywhere, this `scale factor' can by written $a(t_1)=\frac{r(t_1)}{r(t_0)}.$
+One can show that a general metric can be written as
+\begin{equation}
+    g_{\mu\nu}=\begin{pmatrix}
+        -1 & 0      & 0      & 0      \\
+        0  & a(t)^2 & 0      & 0      \\
+        0  & 0      & a(t)^2 & 0      \\
+        0  & 0      & 0      & a(t)^2
+    \end{pmatrix}.\label{eq:metric-in-LCDM}
+\end{equation}
+(NEED TO CHECK THIS)
+Using $\mathrm{d}s^2=0$, and explicitly using $x_0$ as the time coordinate 
+and $x_1,x_2,x_3$ the three spatial dimensions in spherical polar coordinates
+i.e., $x_1,x_2,x_3=r,\theta,\phi$, then the infinitesimal distance as a function of time only depends on
+the radial direction $r$ between two points without loss of generality:
+$\mathrm{d}r^2=\mathrm{d}t^2/a(t)^2$.
+Integrating along the null geodesic, we obtain the comoving distance between the two points:
+\begin{equation}
+    D_c(t)=\int_{x_1}^{x_2}\mathrm{d}x=\int_{t_1}^{t}\frac{\mathrm{d}t'}{a(t')}.
+    \label{eq:comoving-dist-t}
+\end{equation}
+In the final equation on the right, we change the variable to obtain
+\begin{equation}
+    D_c(t)=\int_{a(t)}^{1}\frac{\mathrm{d}a'}{a'\cdot\frac{\mathrm{d}a'}{\mathrm{d}t}}.
+    \label{eq:comoving-dist-a1}
+\end{equation}
